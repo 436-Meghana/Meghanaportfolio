@@ -1,8 +1,15 @@
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import "./App.css";
 
 function App() {
+  const [showWelcome, setShowWelcome] = useState(true);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => setShowWelcome(false), 5000);
+    return () => window.clearTimeout(timer);
+  }, []);
+
   const skills = [
     "Python", "C", "SQL", "Power BI",
     "Machine Learning", "RAG", "LLMs", "GitHub"
@@ -44,7 +51,16 @@ function App() {
   ];
 
   return (
-    <div className="portfolio">
+    <>
+      {showWelcome && (
+        <div className="welcome-screen" role="status" aria-live="polite">
+          <div className="welcome-monogram">M</div>
+          <p>Welcome to my portfolio</p>
+          <h1>S Meghana</h1>
+          <div className="welcome-line"></div>
+        </div>
+      )}
+      <div className={`portfolio${showWelcome ? " portfolio-hidden" : " portfolio-visible"}`}>
 
       <nav className="navbar">
         <div className="nav-links">
@@ -282,18 +298,26 @@ function App() {
           >
             Say Hello ↗
           </a>
+          <a
+            className="primary-btn contact-btn"
+            href="tel:+918618246499"
+          >
+            Contact
+          </a>
 
           <div className="contact-details">
             <a href="mailto:reddymeghana808@gmail.com">
               reddymeghana808@gmail.com
             </a>
+            <a href="tel:+918618246499">+91 8618246499</a>
             <span>Bengaluru, Karnataka, India</span>
           </div>
         </section>
       </main>
 
 
-    </div>
+      </div>
+    </>
   );
 }
 
