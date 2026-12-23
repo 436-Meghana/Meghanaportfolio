@@ -22,7 +22,8 @@ function App() {
       category: "DATA ANALYTICS",
       description:
         "Analyzed donation and consumption patterns using Python and Power BI to improve food redistribution and reduce food waste.",
-      technologies: ["Python", "Power BI"]
+      technologies: ["Python", "Power BI"],
+      liveUrl: "https://finalfoodrescue.vercel.app/"
     },
     {
       number: "02",
@@ -30,7 +31,8 @@ function App() {
       category: "MACHINE LEARNING",
       description:
         "Developed an ML-powered advisory platform that provides crop recommendations based on soil and weather analytics.",
-      technologies: ["Python", "Scikit-learn", "Power BI"]
+      technologies: ["Python", "Scikit-learn", "Power BI"],
+      codeUrl: "https://github.com/436-Meghana/Crop-Disease-Detection-System-Using-Farmer-Queries"
     },
     {
       number: "03",
@@ -46,7 +48,9 @@ function App() {
       category: "WEB DEVELOPMENT",
       description:
         "A beauty and cosmetics project showcasing products, services, and brand information.",
-      technologies: ["React", "HTML", "CSS"]
+      technologies: ["React", "HTML", "CSS"],
+      liveUrl: "https://lumie-beauty-wheat.vercel.app",
+      codeUrl: "https://github.com/436-Meghana/React-Frontend"
     }
   ];
 
@@ -218,6 +222,26 @@ function App() {
                     <span key={tech}>{tech}</span>
                   ))}
                 </div>
+                {project.liveUrl && (
+                  <a
+                    className="project-live-link"
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                )}
+                {project.codeUrl && (
+                  <a
+                    className="project-live-link"
+                    href={project.codeUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Source Code ↗
+                  </a>
+                )}
               </article>
             ))}
           </div>

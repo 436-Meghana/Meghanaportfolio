@@ -635,6 +635,20 @@ a {
   font-size: 11px;
 }
 
+.project-live-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #98702e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.project-live-link:hover {
+  color: #493a27;
+}
+
 /* EXPERIENCE */
 
 .experience-card {
