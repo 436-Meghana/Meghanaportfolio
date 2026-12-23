@@ -47,8 +47,6 @@ function App() {
     <div className="portfolio">
 
       <nav className="navbar">
-        <a href="#home" className="logo"><span></span></a>
-
         <div className="nav-links">
           <a href="#home">Home</a>
           <a href="#about">About</a>
@@ -294,11 +292,6 @@ function App() {
         </section>
       </main>
 
-      <footer className="footer">
-        <a href="#home" className="logo"><span></span></a>
-        <p>     Designed & built by S. Meghana</p>
-        <a href="#home">Back to top ↑</a>
-      </footer>
 
     </div>
   );
